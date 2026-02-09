@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\services",
+    "\\src\\app\\superstore",
+    "\\src\\app\\superstore\\cafeteria",
+    "\\src\\app\\superstore\\cars",
+    "\\src\\app\\superstore\\computers",
+    "\\src\\app\\superstore\\products"
+  ],
+  "SelectedNode": "\\src\\app\\superstore\\products\\page.tsx",
+  "PreviewInSolutionExplorer": false
+}
